@@ -1,7 +1,9 @@
 # Carrot Seeds
 
-The first item you get upon entering the game.
+Carrot seeds are the first item you get upon entering the game. They can be planted in soil to grow a carrot.
 
-# Radish Seeds
+### Information
 
-Purple.
+**File:** carrotSeeds
+
+**Name:** Carrot Seeds
