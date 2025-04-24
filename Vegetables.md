@@ -1,3 +1,3 @@
 # Carrot
 
-The first vegetable encountered in Carrot CLicker.
+The first vegetable encountered in Carrot Licker.
