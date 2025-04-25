@@ -1,3 +1,4 @@
+![Carrot](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/veg/carrot.png).
 # Carrot
 
 The first vegetable encountered in Carrot Cicker.
@@ -13,4 +14,6 @@ The first vegetable encountered in Carrot Cicker.
 **Price:** 7
 
 **GrowthTime:** 20
+
+
 
