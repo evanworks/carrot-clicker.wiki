@@ -9,7 +9,7 @@ The first vegetable encountered in Carrot Cicker.
 
 **Name:** Carrot
 
-**Description:** Light and juicy
+**Description:** Light and juicy.
 
 **Price:** 7
 
