@@ -4,13 +4,13 @@ The first vegetable encountered in Carrot Cicker.
 
 ### Information
 
-"File:" carrot
+**File:** carrot
 
-"Name:" Carrot
+**Name:** Carrot
 
-"Description:" Light and juicy
+**Description:** Light and juicy
 
-"Price:" 7
+**Price:** 7
 
-"GrowthTime:" 20
+**GrowthTime:** 20
 
