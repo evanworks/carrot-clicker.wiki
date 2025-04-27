@@ -1,0 +1,55 @@
+#Updates#
+
+0.0.11[4/27/25]
+Fixed the radish seeds because they were not showing up in the shop
+
+0.0.10[4/27/25]
+Fixed version name
+
+0.0.9[4/27/25]
+Rasdish
+Finally added another veg to the game
+Radish:
+$15 to buy seeds
+$20 selling price
+120 seconds to grow with water
+
+0.0.8[4/27/25]
+Version name
+You see, before this, you could not see what version you were in from the game
+So, in the top right corner, there is now the version name
+
+0.0.7[4/26/25]
+Midday update
+minor plot refactor
+Basicaly moved the code for the plots
+
+0.0.6[4/25/25]
+Watering can, box
+added a watering can so the seeds can grow faster
+Basically, you now put the veg in the box and it will be sold (finished sell shop)
+
+0.0.5[4/24/25]
+idek why I did two updates in a single day instead of just doing one big one
+
+0.0.4[4/24/25]
+Shopping and selling 
+continued work on the sell shop
+added buy shop so you can buy seeds and plots
+
+0.0.3[4/23/25]
+Major code refactoring to make it OOP, and inventory rewrite
+Basically just moved the code around for fun
+
+0.0.2[9/25/24]
+selling
+Started working on the sell shop
+
+0.0.1[???]
+initialization
+Added carrots
+Carrots:
+$5 to buy seeds
+$7 selling price
+20 seconds to grow with water
+(Nobody knows the date because this idea was made in like 2023)
