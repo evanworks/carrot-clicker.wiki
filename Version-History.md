@@ -1,5 +1,7 @@
 # Updates
 
+This is where you can find out Carrot Clicker's past and what we did in recent updates/paches
+
 ## 0.0.14[4/27/25]
 
 **fixed sprinkler**
