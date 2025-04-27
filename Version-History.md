@@ -1,13 +1,22 @@
 # Updates
 
 ## 0.0.14[4/27/25]
+
 fixed sprinkler
 
+If you placed 2 sprinklers next to each other, they would not water any plots.
+
 ## 0.0.13[4/27/25]
-i hate gamedev
+
+Sprinkler fixed
+
+It did not appear in the shop. (Same thing as the radish seeds in 0.0.11)
 
 ## 0.0.12[4/27/25]
+
 Sprinkler
+
+Added sprinkler. The sprinkler is under the can category (where you find the watering can). The sprinkler will automatically water the surrounding plots. When you buy the sprinkler, you will receive it in your inventory. You then have to place it on a plot and let it work its magic on the surrounding tiles. (It does take up a plot, so you can not plant where you place the sprinkler)
 
 ## 0.0.11[4/27/25]
 
