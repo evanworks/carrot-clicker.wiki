@@ -22,4 +22,5 @@ Radish seeds are the second item you get upon entering the game. They can be pla
 **Name:** Radish Seeds
 
 **Cost:** $15
+
 ![Radish Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/radishSeeds.png)
