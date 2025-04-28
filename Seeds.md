@@ -1,3 +1,4 @@
+![Carrot Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/carrotSeeds.png)
 # Carrot Seeds
 
 Carrot seeds are the first item you get upon entering the game. They can be planted in soil to grow a Carrot.
@@ -10,7 +11,7 @@ Carrot seeds are the first item you get upon entering the game. They can be plan
 
 **Cost:** $5
 
-![Carrot Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/carrotSeeds.png)
+![Radish Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/radishSeeds.png)
 # Radish Seeds
 
 Radish seeds are the second item you get upon entering the game. They can be planted in soil to grow a Radish.
@@ -23,4 +24,3 @@ Radish seeds are the second item you get upon entering the game. They can be pla
 
 **Cost:** $15
 
-![Radish Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/radishSeeds.png)
