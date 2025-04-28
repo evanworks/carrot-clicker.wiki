@@ -32,7 +32,7 @@ The second vegetable encountered in Carrot Cicker. Costs more and is worth more 
 
 **Price:** $20
 
-**GrowthTime:** 120sec
+**GrowthTime:** 120s
 
 
 
