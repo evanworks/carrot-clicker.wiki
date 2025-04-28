@@ -14,7 +14,7 @@ Carrot seeds are the first item you get upon entering the game. They can be plan
 ![Radish Seeds](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/seed/radishSeeds.png)
 # Radish Seeds
 
-Radish seeds are the second item you get upon entering the game. They can be planted in soil to grow a Radish.
+Radish seeds can be planted in soil to grow a Radish. They are found initially in the shop.
 
 ### Information
 
