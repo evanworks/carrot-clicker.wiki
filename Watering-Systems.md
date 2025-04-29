@@ -8,7 +8,7 @@ The watering can is the first permanent item in Carrot Clicker. Clicking on a fa
 
 # Sprinkler
 
-Sprinklers can be bought in the shop for $30 each. 
+Sprinklers can be bought in the shop for $30 each. They can be placed on a farm plot, preventing growing crops on that plot but watering the eight plots around it every time they become dry. 
 
 **Known bug:** Shoveling up sprinklers does not give you a sprinkler item
  
