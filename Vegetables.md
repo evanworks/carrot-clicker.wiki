@@ -1,4 +1,4 @@
-Vegetables are the cash-producing item in Carrot Clicker. There are currently 2 types. Growth time is with water. To calculate the growth time without water, just multiply the growth time with water by 4. ex, a carrot's growth time with water is 20 **times 4** A carrot's growth time without water is 80
+Vegetables are the cash-producing item in Carrot Clicker. There are currently 2 types. Growth time implies watered. To calculate the growth time without water, just multiply the growth time with water by 4. ex, a carrot's growth time with water is 20 **times 4** A carrot's growth time without water is 80
 
 ![Carrot](https://raw.githubusercontent.com/evanworks/carrot-clicker/refs/heads/main/res/img/veg/carrot.png)
 # Carrot
